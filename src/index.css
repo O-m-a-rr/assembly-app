@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Hanken Grotesk", sans-serif;
+  background-color: #282726;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  height: 100vh;
+}
+
+top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+header > h1 {
+  font-size: 20px;
+  color: #f9f4da;
+}
+
+header > p {
+  font-size: 14px;
+  color: #8e8e8e;
+  max-width: 350px;
+}
+
+#notice {
+  width: 100%;
+  font-weight: 500;
+  color: #f9f4da;
+  padding: 6px 0;
+  border-radius: 4px;
+  max-width: 350px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#notice > h4 {
+  font-size: 20px;
+  margin: 0;
+}
+#notice > h5 {
+  font-size: 16px;
+  margin: 0;
+}
+
+main {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+}
+
+.eliminations {
+  display: flex;
+  max-width: 350px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5px;
+}
+
+.eliminations > p {
+  border-radius: 3px;
+  padding: 4.5px;
+  position: relative;
+  margin: 0;
+  min-width: 25px;
+  min-height: 24px;
+}
+
+/* Dimmed overlay with skull on "lost" languages */
+.eliminations > p.wrong::before {
+  content: "\1F480";
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  font-size: 0.85rem;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.letters-container {
+  display: flex;
+  gap: 2px;
+  margin-top: 40px;
+}
+
+.letters-container > p {
+  width: 40px;
+  height: 40px;
+  border-bottom: 1px solid #f9f4da;
+  background-color: #323232;
+  color: #f9f4da;
+  font-size: 18px;
+  font-weight: 700;
+  align-content: center;
+  margin: 0;
+}
+
+#board {
+  width: 480px;
+  margin: 40px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+button {
+  border: 1px solid #d7d7d7;
+  color: #1e1e1e;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: "Hanken Grotesk", sans-serif;
+  cursor: pointer;
+}
+
+#board > button {
+  padding: 6px;
+  width: 40px;
+  height: 40px;
+}
+
+#new-game {
+  padding: 6px 12px;
+  background-color: #11b5e5;
+  width: 228px;
+  height: 40px;
+}
+
+.board-btn {
+  background-color: #fcba29;
+}
+
+.btn-correct {
+  background-color: #10a95b;
+}
+
+.btn-wrong {
+  background-color: #ec5d49;
+}

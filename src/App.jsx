@@ -1,3 +1,4 @@
+import "./index.css";
 import Top from "./components/Top";
 import Eliminations from "./components/Eliminations";
 import Letters from "./components/Letters";
